@@ -1,16 +1,13 @@
-## Hi there 👋
+# 👋 ¡Hola! Soy Harold
 
-<!--
-**Harold0831/Harold0831** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Desarrollador de software apasionado y en constante aprendimiento.
 
-Here are some ideas to get you started:
+- 🤝 Abierto a colaborar en: proyectos open source, librerías, tooling
+- ✉️ Contacto: <harold3112@gmail.com>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+## 📫 Dónde encontrarme
+- LinkedIn: [Harold Jimenez](https://www.linkedin.com/in/harold-gabriel-jimenez-castro-24a6a2214)
+- Instagram: [@harold.j.c](https://www.instagram.com/harold.j.c/)
+
+---
