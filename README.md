@@ -30,8 +30,8 @@ Desarrollador frontend/full-stack, enfocado en construir aplicaciones web con **
 
 ## 📊 Estadísticas
 
-![Estadísticas de GitHub](https://github-readme-stats.vercel.app/api?username=Harold0831&show_icons=true&theme=default&hide_border=true&count_private=true)
-![Racha de contribuciones](https://github-readme-streak-stats.herokuapp.com/?user=Harold0831&hide_border=true)
+![Estadísticas de GitHub](https://github-readme-stats.vercel.app/api?username=Harold0831&show_icons=true&theme=default&hide_border=true)
+![Racha de contribuciones](https://streak-stats.demolab.com/?user=Harold0831&hide_border=true)
 
 ## 📫 Dónde encontrarme
 - LinkedIn: [Harold Jimenez](https://www.linkedin.com/in/harold-gabriel-jimenez-castro-24a6a2214)
