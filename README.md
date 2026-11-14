@@ -22,7 +22,6 @@ Desarrollador frontend/full-stack, enfocado en construir aplicaciones web con **
 | Proyecto | Descripción | Demo |
 |---|---|---|
 | **peso-gastos** | Gestor de gastos personales | [Ver demo](https://peso-gastos.vercel.app) |
-| **para-ti** | Sitio web a medida para cliente | [Ver demo](https://para-tilov.vercel.app) |
 | **noelia-portafolio** | Portafolio profesional para cliente | [Ver demo](https://noelia-portafolio.vercel.app) |
 | **capuzzoberroa** | Sitio web para cliente | [Ver demo](https://capuzzoberroa.vercel.app) |
 
